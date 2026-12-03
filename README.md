@@ -1,4 +1,4 @@
-# Super-resolution on DIV2K: DIP, conditional diffusion, and SwinIR-light
+# Super-resolution on DIV2K: DIP, Conditional Diffusion, and SwinIR-Light
 
 COMSM0160 Advanced Visual AI coursework. Three super-resolution methods are compared on DIV2K bicubic x8, with Gaussian noise added to the LR input (sigma 0, 5, 10, 15, 25, 50) and a harder x16 setting:
 
