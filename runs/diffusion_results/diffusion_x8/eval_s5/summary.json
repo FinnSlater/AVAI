@@ -1,0 +1,12 @@
+{
+  "diffusion_psnr_y": 23.494473700677226,
+  "diffusion_ssim_y": 0.42581249331893456,
+  "diffusion_psnr_rgb": 21.507016355865353,
+  "diffusion_lpips": 0.5525303065776825,
+  "bicubic_psnr_y": 25.29907692619154,
+  "bicubic_ssim_y": 0.5998916286941729,
+  "bicubic_psnr_rgb": 23.458079544416766,
+  "bicubic_lpips": 0.715569195151329,
+  "n_images": 10,
+  "sigma": 5.0
+}

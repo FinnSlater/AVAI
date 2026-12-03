@@ -1,0 +1,12 @@
+{
+  "swinir_psnr_y": 20.142788557731908,
+  "swinir_ssim_y": 0.3633890101105068,
+  "swinir_psnr_rgb": 16.37756952973671,
+  "swinir_lpips": 0.88199582695961,
+  "bicubic_psnr_y": 22.700572681875133,
+  "bicubic_ssim_y": 0.49861925126451745,
+  "bicubic_psnr_rgb": 19.442495475418816,
+  "bicubic_lpips": 0.8681077122688293,
+  "n_images": 10,
+  "sigma": 25.0
+}

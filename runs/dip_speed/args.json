@@ -1,0 +1,23 @@
+{
+  "data": "/content/D",
+  "cache": "/content/cache",
+  "out": "/content/drive/MyDrive/AVAI/runs/dip_speed",
+  "scale": 8,
+  "split": "valid",
+  "n_images": 1,
+  "crop": 512,
+  "iters": 200,
+  "lr": 0.01,
+  "reg_noise": 0.05,
+  "input_depth": 32,
+  "channels": 128,
+  "skip": 4,
+  "scales": 5,
+  "ema": 0.99,
+  "seed": 0,
+  "log_every": 50,
+  "ckpt_every": 250,
+  "threads": 0,
+  "lpips": false,
+  "save_images": false
+}

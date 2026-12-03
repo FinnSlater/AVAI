@@ -1,0 +1,15 @@
+{
+  "dip_psnr_y": 24.772623043568757,
+  "dip_ssim_y": 0.5820914929289022,
+  "dip_psnr_rgb": 22.9333880876435,
+  "dip_lpips": 0.5915068447589874,
+  "bicubic_psnr_y": 24.182133920927615,
+  "bicubic_ssim_y": 0.5574050889797242,
+  "bicubic_psnr_rgb": 21.549885370383222,
+  "bicubic_lpips": 0.8185681521892547,
+  "n_images": 10,
+  "sigma": 15.0,
+  "scale": 8,
+  "iters": 750,
+  "arch": "lab"
+}
